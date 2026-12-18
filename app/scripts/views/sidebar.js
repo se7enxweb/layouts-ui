@@ -31,7 +31,7 @@ module.exports = Core.View.extend({
   on_change_parameters: function() {
     const hasContentFieldChanged = this.model._previousAttributes.parameters.content !== this.model.attributes.parameters.content
     const isComponent = this.model.attributes.definition_identifier.startsWith('ibexa_component') ||
-      this.model.attributes.definition_identifier.startsWith('ezcomponent');
+      this.model.attributes.definition_identifier.startsWith('sylius_component');
 
     if(!hasContentFieldChanged || !isComponent) return;
 
@@ -72,7 +72,6 @@ module.exports = Core.View.extend({
   //TODO: Call some ajax to change collection type and bind to that event in sidebar
   $change_collection_type: function(){
     var data = this.serialize().params.block_collection;
-    data.new_type = parseInt(data.new_type);
 
     this.model.default_bm_collection().sync_change_type(data);
   },
