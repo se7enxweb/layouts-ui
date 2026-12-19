@@ -1,6 +1,6 @@
-# Netgen Layouts user interface
+# Exponential Platform Layouts user interface
 
-This repository contains the user interface for Netgen Layouts.
+This repository contains the user interface for Exponential Platform Layouts.
 
 ## Requirements
 
