@@ -31,7 +31,7 @@ jobs:
 
       - run: composer update --prefer-dist
 
-      - run: yarn install
+      - run: yarn install --ignore-engines
       - run: yarn global add grunt-cli
       - run: cp grunt.json.dist grunt.json
 
