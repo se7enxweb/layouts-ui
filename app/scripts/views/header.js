@@ -169,7 +169,7 @@ module.exports = Core.View.extend({
   },
 
   setPageTitle: function(){
-    document.title = this.model.get('name') + ' - Netgen Layouts';
+    document.title = this.model.get('name') + ' - Exponential Platform Layouts';
   },
 
 });
